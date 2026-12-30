@@ -4,6 +4,16 @@ A leave-one-page-out experiment on 18 pages of Japanese mathematical prose. Can 
 
 Keeping **two nearby kanji per side** alongside kana raised whole-run top-1 retrieval from **88 to 143 of 641** eligible masks (13.7% to 22.3%). The ten hiragana from the KMNIST class map alone gave **11 of 641** (1.7%). The experiment uses those ten labels as a text filter. It assumes perfect character recognition and uses no images, OCR or neural model.
 
+## How fast can a damaged Japanese arithmetic diagram be recovered?
+
+In [Murai’s eight-row triangle](MURAI.md), exactly **one of 293,930** ways to hide twelve interior entries permits recovery in one parallel round. Others require six. We checked all 2,097,152 masks, solved an alternating erasure game and measured lexical valency on local sums separately from the prose corpus.
+
+[Rod numerals](murai.json) · [Minimum, maximum and game values](murai_times.csv) · [Fixed-point proof](MURAI.md#where-banachs-theorem-applies) · [Verifier](murai.py)
+
+~~~sh
+python3 -B murai.py --verify
+~~~
+
 ## Does the minimum keep growing?
 
 The 18-page plateau at **8** breaks. The 30 additional mathematical PDFs alone require **26** categories per form at the maximum. Both attachment orders reach **28** on 133,706 tokens from 71 sources. Removing any one source leaves the minimum at 26 or higher. The entire finite sample leaves divergence open.

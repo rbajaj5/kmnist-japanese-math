@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 465" width="940" height="465">
+<title>Murai's triangle with twelve entries hidden in two different ways</title>
+<desc>Filled circles show hidden values after recovery. Alternating rows take one round.
+A chain of six consecutive hidden parents forces six rounds.</desc>
+<rect width="940" height="465" fill="#faf9f4"/>
+<path d="M470 30V400" stroke="#d6d5cc"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#192c39">
+<text x="470" y="441" font-size="16">Filled circles mark the 12 erased entries. Numbers show the recovered values.</text>
+<text x="235" y="40" font-size="24" font-weight="bold" fill="#086960">One round</text>
+<g transform="translate(235 80)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(210 123)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(260 123)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(185 166)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(235 166)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">2</text></g>
+<g transform="translate(285 166)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(160 209)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(210 209)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">3</text></g>
+<g transform="translate(260 209)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">3</text></g>
+<g transform="translate(310 209)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(135 252)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(185 252)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">4</text></g>
+<g transform="translate(235 252)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">6</text></g>
+<g transform="translate(285 252)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">4</text></g>
+<g transform="translate(335 252)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(110 295)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(160 295)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">5</text></g>
+<g transform="translate(210 295)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">10</text></g>
+<g transform="translate(260 295)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">10</text></g>
+<g transform="translate(310 295)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">5</text></g>
+<g transform="translate(360 295)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(85 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(135 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">6</text></g>
+<g transform="translate(185 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">15</text></g>
+<g transform="translate(235 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">20</text></g>
+<g transform="translate(285 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">15</text></g>
+<g transform="translate(335 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">6</text></g>
+<g transform="translate(385 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(60 381)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(110 381)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">7</text></g>
+<g transform="translate(160 381)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">21</text></g>
+<g transform="translate(210 381)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">35</text></g>
+<g transform="translate(260 381)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">35</text></g>
+<g transform="translate(310 381)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">21</text></g>
+<g transform="translate(360 381)"><circle r="19" fill="#086960" stroke="#086960"/><text y="6" fill="white" font-size="17">7</text></g>
+<g transform="translate(410 381)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<text x="705" y="40" font-size="24" font-weight="bold" fill="#99432a">Six rounds</text>
+<g transform="translate(705 80)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(680 123)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(730 123)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(655 166)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(705 166)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">2</text></g>
+<g transform="translate(755 166)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(630 209)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(680 209)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">3</text></g>
+<g transform="translate(730 209)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">3</text></g>
+<g transform="translate(780 209)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(605 252)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(655 252)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">4</text></g>
+<g transform="translate(705 252)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">6</text></g>
+<g transform="translate(755 252)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">4</text></g>
+<g transform="translate(805 252)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(580 295)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(630 295)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">5</text></g>
+<g transform="translate(680 295)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">10</text></g>
+<g transform="translate(730 295)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">10</text></g>
+<g transform="translate(780 295)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">5</text></g>
+<g transform="translate(830 295)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(555 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(605 338)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">6</text></g>
+<g transform="translate(655 338)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">15</text></g>
+<g transform="translate(705 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">20</text></g>
+<g transform="translate(755 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">15</text></g>
+<g transform="translate(805 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">6</text></g>
+<g transform="translate(855 338)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(530 381)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+<g transform="translate(580 381)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">7</text></g>
+<g transform="translate(630 381)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">21</text></g>
+<g transform="translate(680 381)"><circle r="19" fill="#99432a" stroke="#99432a"/><text y="6" fill="white" font-size="17">35</text></g>
+<g transform="translate(730 381)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">35</text></g>
+<g transform="translate(780 381)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">21</text></g>
+<g transform="translate(830 381)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">7</text></g>
+<g transform="translate(880 381)"><circle r="19" fill="#ffffff" stroke="#a4afb3"/><text y="6" fill="#192c39" font-size="17">1</text></g>
+</g></svg>
