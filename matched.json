@@ -1,0 +1,210 @@
+{
+  "tokens": 133706,
+  "sources": 71,
+  "radius": 8,
+  "thresholds": {
+    "LR": 25,
+    "RL": 26
+  },
+  "cue_occurrences": 1273,
+  "slots": [
+    {
+      "id": 206,
+      "word": "定義",
+      "count": 357,
+      "bit": 1
+    },
+    {
+      "id": 1747,
+      "word": "定める",
+      "count": 22,
+      "bit": 1
+    },
+    {
+      "id": 725,
+      "word": "特徴",
+      "count": 9,
+      "bit": 1
+    },
+    {
+      "id": 687,
+      "word": "呼ぶ",
+      "count": 63,
+      "bit": 1
+    },
+    {
+      "id": 1404,
+      "word": "距離",
+      "count": 28,
+      "bit": 2
+    },
+    {
+      "id": 468,
+      "word": "分離",
+      "count": 5,
+      "bit": 2
+    },
+    {
+      "id": 5239,
+      "word": "隔たり",
+      "count": 1,
+      "bit": 2
+    },
+    {
+      "id": 3941,
+      "word": "乖離",
+      "count": 4,
+      "bit": 2
+    },
+    {
+      "id": 1006,
+      "word": "違い",
+      "count": 19,
+      "bit": 2
+    },
+    {
+      "id": 350,
+      "word": "区別",
+      "count": 23,
+      "bit": 2
+    },
+    {
+      "id": 249,
+      "word": "対応",
+      "count": 237,
+      "bit": 4
+    },
+    {
+      "id": 105,
+      "word": "一致",
+      "count": 31,
+      "bit": 4
+    },
+    {
+      "id": 379,
+      "word": "類似",
+      "count": 112,
+      "bit": 4
+    },
+    {
+      "id": 143,
+      "word": "同型",
+      "count": 270,
+      "bit": 4
+    },
+    {
+      "id": 115,
+      "word": "写像",
+      "count": 92,
+      "bit": 4
+    }
+  ],
+  "nearest_population": {
+    "population": 490330213610328000,
+    "coverage_states": 238560,
+    "filters": [
+      {
+        "order": "LR",
+        "form_id": 15,
+        "width": 26,
+        "removable_candidates": 9,
+        "survivors": 72613819766376000
+      },
+      {
+        "order": "LR",
+        "form_id": 47,
+        "width": 26,
+        "removable_candidates": 5,
+        "survivors": 6666552332444700
+      },
+      {
+        "order": "LR",
+        "form_id": 206,
+        "width": 26,
+        "removable_candidates": 5,
+        "survivors": 552549976373160
+      },
+      {
+        "order": "LR",
+        "form_id": 249,
+        "width": 26,
+        "removable_candidates": 2,
+        "survivors": 4370252743620
+      },
+      {
+        "order": "RL",
+        "form_id": 249,
+        "width": 27,
+        "removable_candidates": 5,
+        "survivors": 4370252743620
+      }
+    ],
+    "joint_upper": 4370252743620
+  },
+  "nearest": {
+    "seed": 82594,
+    "trials": 10000,
+    "pool_sizes": [
+      1,
+      26,
+      100,
+      4,
+      21,
+      221,
+      2193,
+      301,
+      18,
+      19,
+      1,
+      15,
+      3,
+      1,
+      1
+    ],
+    "distinct_unordered_sets": 10000,
+    "screened_out": 10000,
+    "triad": {
+      "tie": 0,
+      "better": 0,
+      "miss": 10000
+    },
+    "binary": {
+      "tie": 0,
+      "better": 0,
+      "miss": 10000
+    }
+  },
+  "band": {
+    "seed": 92594,
+    "trials": 10000,
+    "pool_sizes": [
+      7,
+      112,
+      100,
+      58,
+      75,
+      221,
+      2193,
+      301,
+      82,
+      108,
+      16,
+      101,
+      31,
+      11,
+      30
+    ],
+    "distinct_unordered_sets": 10000,
+    "screened_out": 9956,
+    "triad": {
+      "tie": 25,
+      "better": 18,
+      "miss": 9957
+    },
+    "binary": {
+      "tie": 25,
+      "better": 18,
+      "miss": 9957
+    }
+  }
+}

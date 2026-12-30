@@ -4,6 +4,16 @@ A leave-one-page-out experiment on 18 pages of Japanese mathematical prose. Can 
 
 Keeping **two nearby kanji per side** alongside kana raised whole-run top-1 retrieval from **88 to 143 of 641** eligible masks (13.7% to 22.3%). The ten hiragana from the KMNIST class map alone gave **11 of 641** (1.7%). The experiment uses those ten labels as a text filter. It assumes perfect character recognition and uses no images, OCR or neural model.
 
+## How often do 15 random Japanese words reach 25/26?
+
+With 1,273 cue occurrences held fixed, **43 of 10,000** sets matched or improved on the original cues when each word's frequency could vary by 10%. There were **25 ties** and **18 improvements**, including one result of **25/24**. The closest-frequency rule gave **0 of 10,000** and forced four words into every draw. A single nearby-cue flag gave the same classifications as three family bits.
+
+[Results and examples](MATCHED.md) · [All 20,000 draws](matched_draws.csv.gz) · [Exact fits](matched_fits.csv) · [Grok audit instructions](GROK_MATCHED.md)
+
+~~~sh
+python3 -B check_matched.py --verify
+~~~
+
 ## Do Sanskrit context labels reduce the maximum?
 
 Renaming 定義, 距離 and 対応 as *lakṣaṇa*, *viprakarṣa* and *ānurūpya* leaves **28/28** unchanged on the 71-source corpus. Tagging words by which cue families occur within eight tokens gives **25/26**. A single flag for any nearby cue matches that result with 778 fewer forms. The reduction depends on splitting the vocabulary by context. The three separate labels add no further reduction in this comparison.
