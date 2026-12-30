@@ -4,6 +4,16 @@ A leave-one-page-out experiment on 18 pages of Japanese mathematical prose. Can 
 
 Keeping **two nearby kanji per side** alongside kana raised whole-run top-1 retrieval from **88 to 143 of 641** eligible masks (13.7% to 22.3%). The ten hiragana from the KMNIST class map alone gave **11 of 641** (1.7%). The experiment uses those ten labels as a text filter. It assumes perfect character recognition and uses no images, OCR or neural model.
 
+## Which six words preserve 25/24?
+
+Among the 32,768 subsets of the best 15-word draw, the unique smallest set reaching **25 left-first and 24 right-first** is **れる, 話題, これ, 曲面, 対し, 全体**. Every one of the 512 sets containing all six succeeds under both tagging rules. The other 32,256 require at least 25 right-first. A single occurrence of し also explains why an eight-token window is necessary here.
+
+[Proof and examples](SUBSETS.md) · [All subsets](subsets.csv.gz) · [Grok audit instructions](GROK_SUBSETS.md)
+
+~~~sh
+python3 -B subsets.py --verify
+~~~
+
 ## How often do 15 random Japanese words reach 25/26?
 
 With 1,273 cue occurrences held fixed, **43 of 10,000** sets matched or improved on the original cues when each word's frequency could vary by 10%. There were **25 ties** and **18 improvements**, including one result of **25/24**. The closest-frequency rule gave **0 of 10,000** and forced four words into every draw. A single nearby-cue flag gave the same classifications as three family bits.

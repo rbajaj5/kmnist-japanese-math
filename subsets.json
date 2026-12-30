@@ -1,0 +1,459 @@
+{
+  "parent": "band-3880",
+  "radius": 8,
+  "tokens": 133706,
+  "target": {
+    "LR": 25,
+    "RL": 24
+  },
+  "slots": [
+    {
+      "id": 208,
+      "word": "れる",
+      "bit": 1,
+      "family": 1,
+      "count": 326
+    },
+    {
+      "id": 2332,
+      "word": "本来",
+      "bit": 2,
+      "family": 1,
+      "count": 21
+    },
+    {
+      "id": 1460,
+      "word": "示せ",
+      "bit": 4,
+      "family": 1,
+      "count": 9
+    },
+    {
+      "id": 877,
+      "word": "任意",
+      "bit": 8,
+      "family": 1,
+      "count": 65
+    },
+    {
+      "id": 363,
+      "word": "ポイント",
+      "bit": 16,
+      "family": 2,
+      "count": 30
+    },
+    {
+      "id": 3099,
+      "word": "平均値",
+      "bit": 32,
+      "family": 2,
+      "count": 5
+    },
+    {
+      "id": 5665,
+      "word": "炙り出す",
+      "bit": 64,
+      "family": 2,
+      "count": 1
+    },
+    {
+      "id": 1638,
+      "word": "顕著",
+      "bit": 128,
+      "family": 2,
+      "count": 4
+    },
+    {
+      "id": 221,
+      "word": "現れる",
+      "bit": 256,
+      "family": 2,
+      "count": 18
+    },
+    {
+      "id": 1366,
+      "word": "話題",
+      "bit": 512,
+      "family": 2,
+      "count": 21
+    },
+    {
+      "id": 172,
+      "word": "これ",
+      "bit": 1024,
+      "family": 4,
+      "count": 248
+    },
+    {
+      "id": 216,
+      "word": "スタック",
+      "bit": 2048,
+      "family": 4,
+      "count": 29
+    },
+    {
+      "id": 1439,
+      "word": "曲面",
+      "bit": 4096,
+      "family": 4,
+      "count": 118
+    },
+    {
+      "id": 20,
+      "word": "対し",
+      "bit": 8192,
+      "family": 4,
+      "count": 284
+    },
+    {
+      "id": 449,
+      "word": "全体",
+      "bit": 16384,
+      "family": 4,
+      "count": 94
+    }
+  ],
+  "endpoints": {
+    "minimum": {
+      "binary": 7231,
+      "triad": 7918,
+      "mask": 30209,
+      "ids": [
+        208,
+        1366,
+        172,
+        1439,
+        20,
+        449
+      ],
+      "occurrences": 1091,
+      "tagged_positions": 12553
+    },
+    "full": {
+      "binary": 7301,
+      "triad": 8178,
+      "mask": 32767,
+      "ids": [
+        208,
+        2332,
+        1460,
+        877,
+        363,
+        3099,
+        5665,
+        1638,
+        221,
+        1366,
+        172,
+        216,
+        1439,
+        20,
+        449
+      ],
+      "occurrences": 1273,
+      "tagged_positions": 14094
+    }
+  },
+  "tested": 32768,
+  "exact": 512,
+  "by_size": [
+    {
+      "size": 0,
+      "tested": 1,
+      "exact": 0
+    },
+    {
+      "size": 1,
+      "tested": 15,
+      "exact": 0
+    },
+    {
+      "size": 2,
+      "tested": 105,
+      "exact": 0
+    },
+    {
+      "size": 3,
+      "tested": 455,
+      "exact": 0
+    },
+    {
+      "size": 4,
+      "tested": 1365,
+      "exact": 0
+    },
+    {
+      "size": 5,
+      "tested": 3003,
+      "exact": 0
+    },
+    {
+      "size": 6,
+      "tested": 5005,
+      "exact": 1
+    },
+    {
+      "size": 7,
+      "tested": 6435,
+      "exact": 9
+    },
+    {
+      "size": 8,
+      "tested": 6435,
+      "exact": 36
+    },
+    {
+      "size": 9,
+      "tested": 5005,
+      "exact": 84
+    },
+    {
+      "size": 10,
+      "tested": 3003,
+      "exact": 126
+    },
+    {
+      "size": 11,
+      "tested": 1365,
+      "exact": 126
+    },
+    {
+      "size": 12,
+      "tested": 455,
+      "exact": 84
+    },
+    {
+      "size": 13,
+      "tested": 105,
+      "exact": 36
+    },
+    {
+      "size": 14,
+      "tested": 15,
+      "exact": 9
+    },
+    {
+      "size": 15,
+      "tested": 1,
+      "exact": 1
+    }
+  ],
+  "necessary": [
+    {
+      "cue": 208,
+      "form": 249,
+      "position": 90386,
+      "demand": "RRRLLLLL$",
+      "source": "blog08",
+      "unit": 1,
+      "tree": 52,
+      "token": 43,
+      "cue_offsets": [
+        -3
+      ]
+    },
+    {
+      "cue": 1366,
+      "form": 249,
+      "position": 84343,
+      "demand": "RRRRRRRRRLL$",
+      "source": "blog03",
+      "unit": 1,
+      "tree": 18,
+      "token": 13,
+      "cue_offsets": [
+        2
+      ]
+    },
+    {
+      "cue": 172,
+      "form": 15,
+      "position": 12209,
+      "demand": "RLLLLLLLL$",
+      "source": "212",
+      "unit": 8,
+      "tree": 14,
+      "token": 11,
+      "cue_offsets": [
+        -8
+      ]
+    },
+    {
+      "cue": 1439,
+      "form": 47,
+      "position": 30019,
+      "demand": "RRRLLLL$",
+      "source": "164",
+      "unit": 15,
+      "tree": 1,
+      "token": 17,
+      "cue_offsets": [
+        -2
+      ]
+    },
+    {
+      "cue": 20,
+      "form": 249,
+      "position": 60242,
+      "demand": "RRRRRLLLL$",
+      "source": "49",
+      "unit": 1,
+      "tree": 6,
+      "token": 34,
+      "cue_offsets": [
+        -7
+      ]
+    },
+    {
+      "cue": 449,
+      "form": 249,
+      "position": 14168,
+      "demand": "RRLLLLLLL",
+      "source": "160",
+      "unit": 1,
+      "tree": 12,
+      "token": 18,
+      "cue_offsets": [
+        -5
+      ]
+    }
+  ],
+  "radius_seven_obstructions": [
+    12209
+  ],
+  "unmarked_RL": {
+    "15": {
+      "L$": 6448,
+      "LL$": 28672,
+      "LLL$": 38607,
+      "LLLLLLL": 61199,
+      "R$": 49869,
+      "RL$": 29794,
+      "RLL$": 30792,
+      "RLLL$": 26375,
+      "RLLLL$": 45610,
+      "RLLLLL$": 86671,
+      "RLLLLLLLLLL$": 114342,
+      "RRL$": 93152,
+      "RRLL$": 29036,
+      "RRLLL$": 67626,
+      "RRLLLL$": 24267,
+      "RRLLLLLL$": 18913,
+      "RRLLLLLLL$": 105129,
+      "RRRL$": 108397,
+      "RRRLL$": 117355,
+      "RRRLLL$": 61225,
+      "RRRLLLL$": 20246,
+      "RRRRLLL$": 95524,
+      "RRRRRLLLL": 96386,
+      "RRRRRRLLL": 25885
+    },
+    "47": {
+      "$": 5549,
+      "L$": 5064,
+      "LL$": 833,
+      "LLL$": 304,
+      "LLLL$": 5181,
+      "LLLLL$": 12146,
+      "LLLLLL$": 10894,
+      "LLLLLLL$": 5808,
+      "LLLLLLLL$": 8258,
+      "LLLLLLLLLL$": 55066,
+      "LLLLLLLLLLL$": 6810,
+      "RL$": 855,
+      "RLL$": 979,
+      "RLLL$": 19338,
+      "RLLLL$": 16240,
+      "RLLLLLL$": 15590,
+      "RRLL$": 28814,
+      "RRLLLL": 8594,
+      "RRR$": 43799,
+      "RRRL$": 30525,
+      "RRRLLLLL": 8602,
+      "RRRR$": 34596,
+      "RRRRL": 5408,
+      "RRRRRRRLL": 48963
+    },
+    "249": {
+      "L$": 43163,
+      "LL$": 68994,
+      "LLL$": 947,
+      "RL$": 32268,
+      "RLL$": 29762,
+      "RLLLL$": 43928,
+      "RLLLLL": 6557,
+      "RRL$": 1706,
+      "RRLL$": 34472,
+      "RRLLL$": 46968,
+      "RRLLLL$": 48303,
+      "RRLLLLL$": 27321,
+      "RRLLLLLL$": 55285,
+      "RRR$": 44713,
+      "RRRL$": 5286,
+      "RRRLL$": 43900,
+      "RRRLLL$": 40820,
+      "RRRLLLL$": 7373,
+      "RRRLLLLLL$": 57092,
+      "RRRLLLLLLL$": 52494,
+      "RRRRLLLL$": 92581,
+      "RRRRR$": 49567,
+      "RRRRRLLL$": 131566,
+      "RRRRRRRL": 32988
+    }
+  },
+  "unmarked_15": {
+    "LR": {
+      "L$": 6448,
+      "LL$": 28672,
+      "LLL$": 38607,
+      "LLLLLLLLLLR$": 114342,
+      "LLLLLLLRR$": 105129,
+      "LLLLLLRR$": 18913,
+      "LLLLLR$": 86671,
+      "LLLLR$": 45610,
+      "LLLLRR$": 24267,
+      "LLLLRRR$": 20246,
+      "LLLLRRRRR": 96386,
+      "LLLR$": 26375,
+      "LLLRR$": 67626,
+      "LLLRRR$": 61225,
+      "LLLRRRR$": 95524,
+      "LLLRRRRRR": 25885,
+      "LLR$": 30792,
+      "LLRR$": 29036,
+      "LLRRR$": 117355,
+      "LLRRRR": 106261,
+      "LR$": 29794,
+      "LRR$": 93152,
+      "LRRR$": 108397,
+      "LRRRR": 86619,
+      "R$": 49869
+    },
+    "RL": {
+      "L$": 6448,
+      "LL$": 28672,
+      "LLL$": 38607,
+      "LLLLLLL": 61199,
+      "R$": 49869,
+      "RL$": 29794,
+      "RLL$": 30792,
+      "RLLL$": 26375,
+      "RLLLL$": 45610,
+      "RLLLLL$": 86671,
+      "RLLLLLLLLLL$": 114342,
+      "RRL$": 93152,
+      "RRLL$": 29036,
+      "RRLLL$": 67626,
+      "RRLLLL$": 24267,
+      "RRLLLLLL$": 18913,
+      "RRLLLLLLL$": 105129,
+      "RRRL$": 108397,
+      "RRRLL$": 117355,
+      "RRRLLL$": 61225,
+      "RRRLLLL$": 20246,
+      "RRRRLLL$": 95524,
+      "RRRRRLLLL": 96386,
+      "RRRRRRLLL": 25885
+    }
+  }
+}
