@@ -1,0 +1,52 @@
+# How much kanji context helps in Japanese mathematics?
+
+A leave-one-page-out experiment on 18 pages of Japanese mathematical prose. Can we recover a masked sequence of kanji from the characters around it?
+
+Keeping **two nearby kanji per side** alongside kana raised whole-run top-1 retrieval from **88 to 143 of 641** eligible masks (13.7% to 22.3%). The ten hiragana from the KMNIST class map alone gave **11 of 641** (1.7%). The experiment uses those ten labels as a text filter. It assumes perfect character recognition and uses no images, OCR or neural model.
+
+## Reproduce the scores
+
+Use Python 3.10 or later. The standard library is sufficient. After cloning, all checks run offline.
+
+~~~sh
+git clone https://github.com/rbajaj5/kmnist-japanese-math.git
+cd kmnist-japanese-math
+python3 -B kanji_probe.py --verify
+python3 -B -m unittest discover -v
+~~~
+
+The first Python command recomputes rankings for both tasks, all eight context settings and all 18 folds from [numeric features](replay.json.gz). It compares the results with [kanji_scores.json](kanji_scores.json). A successful run prints `Verified all exact scores, per-page counts and page 11 ranks.`
+
+To print a full report or try the pipeline on [three original example pages](example.json), run
+
+~~~sh
+python3 -B kanji_probe.py
+python3 -B kanji_probe.py example.json
+~~~
+
+## Results
+
+Each row uses the same masks and the same training vocabulary within a task. Entries count correct answers. **Whole** hides an entire kanji run. **Final** leaves the prefix visible and hides only the last character.
+
+| Context | Whole top 1 / 641 | Whole top 5 / 641 | Final top 1 / 833 | Final top 5 / 833 |
+|---|---:|---:|---:|---:|
+| Training frequency | 21 | 49 | 72 | 177 |
+| KMNIST ten kana | 11 | 46 | 67 | 152 |
+| All kana | 88 | 171 | 126 | 261 |
+| Kana + nearest 1 kanji per side | 129 | 193 | 241 | 386 |
+| Kana + nearest 2 per side | **143** | 213 | 259 | **420** |
+| Kana + nearest 4 per side | 133 | **215** | **265** | 416 |
+| Kana + nearest 8 per side | 123 | 208 | 232 | 391 |
+| All kana and kanji | 124 | 210 | 234 | 388 |
+
+Both tasks start with 917 positions. The training pages contain the answer for 641 whole runs and 833 final characters. Counting every unseen answer as a miss gives 143/917 (15.6%) for the best observed whole-run top-1 setting. That setting beat kana alone on 14 pages, tied on one and lost on three.
+
+The additional context budgets were tried after the initial comparison. These results describe one document and do not establish an optimal window for other authors or domains. Recovering a string gives no evidence that the model understands its mathematical meaning.
+
+[Method, snapshot format and rounding check](METHOD.md) · [Text and dataset credits](SOURCES.md) · [Citation](CITATION.cff)
+
+## Source and scope
+
+The text comes from Shinichi Mochizuki’s [February 2015 Japanese lecture notes](https://www.kurims.kyoto-u.ac.jp/~motizuki/Uchuusai%20Taihimyuuraa%20riron%20he%20no%20izanai%20%282015-02%29.pdf), pp. 2–19. The original web transcription and PDF are excluded. The numeric snapshot reproduces scoring exactly. Running the text pipeline on another extraction can change the results.
+
+The ten labels come from the [KMNIST project](https://github.com/rois-codh/kmnist). “KMNIST Dataset” (created by CODH), adapted from “Kuzushiji Dataset” (created by NIJL and others), [doi:10.20676/00000341](https://doi.org/10.20676/00000341). The [label inventory](kmnist_labels.txt) is shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

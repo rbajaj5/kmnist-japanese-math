@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this experiment with the commit and scoring mode. Credit the text and label sources listed in SOURCES.md."
+title: "How much kanji context helps in Japanese mathematics?"
+type: software
+authors:
+  - family-names: Bajaj
+    given-names: Ravi
+repository-code: "https://github.com/rbajaj5/kmnist-japanese-math"
+keywords:
+  - Japanese
+  - masked text retrieval
+  - kanji
+  - KMNIST
+  - mathematical language
