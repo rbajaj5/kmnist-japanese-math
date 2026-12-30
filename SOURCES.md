@@ -21,3 +21,12 @@ The original lecture notes remain the author's work. This repository links to th
 Ravi Bajaj, *How much kanji context helps in Japanese mathematics?* The masking protocol, retrieval code, example sentences, numeric features and reported counts are part of this independent experiment. OpenAI Codex assisted with implementation, testing and documentation. The results describe the experiment and carry no endorsement by the source author or dataset creators.
 
 When citing the experiment, use [CITATION.cff](CITATION.cff) and identify the commit and scoring mode. Please also credit the original text and KMNIST sources above.
+
+## Lexical valency experiment
+
+The separate [grammar study](KANAZAWA.md) uses the same Japanese source. It uses no KMNIST labels as grammar features. The measurements, certificate checks, compiler and chart tests are part of this repository's experiment by Ravi Bajaj, developed with assistance from OpenAI Codex.
+
+- Makoto Kanazawa (1998), [Learnable Classes of Categorial Grammars](https://web.stanford.edu/group/cslipublications/cslipublications/site/1575860961.shtml), CSLI Publications. See also [chapter 4 of his dissertation](https://dspace.library.uu.nl/bitstream/1874/629/11/c4.pdf), especially Definition 4.36. The page-indexed statistic and the dependency-to-application conversion are choices made here.
+- Maxim Vishnikin and Alexander Okhotin (2025), [Categorial grammars with unique category assignment](https://arxiv.org/abs/2505.14559), [journal version](https://doi.org/10.1007/s10849-025-09445-9). The rigid recoder implements the construction in the preprint, Definitions 2 and 6, Lemmas 2–5 and Theorem 1.
+- Megagon Labs Tokyo, [GiNZA](https://github.com/megagonlabs/ginza) and [ja_ginza 5.2.0](https://pypi.org/project/ja-ginza/5.2.0/) with [spaCy](https://spacy.io/). The model metadata credits [UD Japanese BCCWJ r2.8](https://github.com/UniversalDependencies/UD_Japanese-BCCWJ), [GSK2014-A (2019)](https://www.gsk.or.jp/catalog/gsk2014-a/), [SudachiDict](https://github.com/WorksApplications/SudachiDict) and [chiVe](https://github.com/WorksApplications/chiVe). Model weights, dictionaries and training corpora are excluded.
+- The optional optimizer uses [SciPy milp](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html) and HiGHS. The standard-library verification path checks the saved mathematical certificates independently.

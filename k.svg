@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="462" viewBox="0 0 960 462" role="img" aria-labelledby="title desc">
+<title id="title">Minimum lexical valency by page count</title>
+<desc id="desc">Left-first reaches eight at page count eight. Right-first reaches eight at fifteen. The recoded left-first grammar assigns one category per output letter throughout.</desc>
+<rect width="960" height="462" fill="#fbfbf7"/>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#253342">
+<text x="40" y="38" font-size="23" font-weight="700">Minimum lexical valency by page count</text>
+<path d="M64 388L898 388" stroke="#d6dcdb" stroke-width="1"/>
+<text x="38" y="393" text-anchor="middle">1</text>
+<path d="M64 349L898 349" stroke="#d6dcdb" stroke-width="1"/>
+<text x="38" y="354" text-anchor="middle">2</text>
+<path d="M64 310L898 310" stroke="#d6dcdb" stroke-width="1"/>
+<text x="38" y="315" text-anchor="middle">3</text>
+<path d="M64 271L898 271" stroke="#d6dcdb" stroke-width="1"/>
+<text x="38" y="276" text-anchor="middle">4</text>
+<path d="M64 232L898 232" stroke="#d6dcdb" stroke-width="1"/>
+<text x="38" y="237" text-anchor="middle">5</text>
+<path d="M64 193L898 193" stroke="#d6dcdb" stroke-width="1"/>
+<text x="38" y="198" text-anchor="middle">6</text>
+<path d="M64 154L898 154" stroke="#d6dcdb" stroke-width="1"/>
+<text x="38" y="159" text-anchor="middle">7</text>
+<path d="M64 115L898 115" stroke="#d6dcdb" stroke-width="1"/>
+<text x="38" y="120" text-anchor="middle">8</text>
+<text x="68" y="416" text-anchor="middle">1</text>
+<text x="116" y="416" text-anchor="middle">2</text>
+<text x="164" y="416" text-anchor="middle">3</text>
+<text x="212" y="416" text-anchor="middle">4</text>
+<text x="260" y="416" text-anchor="middle">5</text>
+<text x="308" y="416" text-anchor="middle">6</text>
+<text x="356" y="416" text-anchor="middle">7</text>
+<text x="404" y="416" text-anchor="middle">8</text>
+<text x="452" y="416" text-anchor="middle">9</text>
+<text x="500" y="416" text-anchor="middle">10</text>
+<text x="548" y="416" text-anchor="middle">11</text>
+<text x="596" y="416" text-anchor="middle">12</text>
+<text x="644" y="416" text-anchor="middle">13</text>
+<text x="692" y="416" text-anchor="middle">14</text>
+<text x="740" y="416" text-anchor="middle">15</text>
+<text x="788" y="416" text-anchor="middle">16</text>
+<text x="836" y="416" text-anchor="middle">17</text>
+<text x="884" y="416" text-anchor="middle">18</text>
+<text x="476" y="446" text-anchor="middle">Pages included, starting at printed page 2</text>
+<path d="M48 74L80 74" stroke="#125694" stroke-width="3"/>
+<text x="90" y="79" >Left first</text>
+<path d="M68 310H116V271H164V271H212V232H260V232H308V232H356V232H404V115H452V115H500V115H548V115H596V115H644V115H692V115H740V115H788V115H836V115H884V115" stroke="#125694" stroke-width="3" fill="none"/>
+<circle cx="68" cy="310" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="116" cy="271" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="164" cy="271" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="212" cy="232" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="260" cy="232" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="308" cy="232" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="356" cy="232" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="404" cy="115" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="452" cy="115" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="500" cy="115" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="548" cy="115" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="596" cy="115" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="644" cy="115" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="692" cy="115" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="740" cy="115" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="788" cy="115" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="836" cy="115" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="884" cy="115" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<circle cx="64" cy="74" r="5" fill="#fbfbf7" stroke="#125694" stroke-width="2"/>
+<path d="M242 74L274 74" stroke="#c34513" stroke-width="3"/>
+<text x="284" y="79" >Right first</text>
+<path d="M68 349H116V310H164V310H212V271H260V271H308V232H356V232H404V154H452V154H500V154H548V154H596V154H644V154H692V154H740V115H788V115H836V115H884V115" stroke="#c34513" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<rect x="65" y="346" width="6" height="6" fill="#c34513"/>
+<rect x="113" y="307" width="6" height="6" fill="#c34513"/>
+<rect x="161" y="307" width="6" height="6" fill="#c34513"/>
+<rect x="209" y="268" width="6" height="6" fill="#c34513"/>
+<rect x="257" y="268" width="6" height="6" fill="#c34513"/>
+<rect x="305" y="229" width="6" height="6" fill="#c34513"/>
+<rect x="353" y="229" width="6" height="6" fill="#c34513"/>
+<rect x="401" y="151" width="6" height="6" fill="#c34513"/>
+<rect x="449" y="151" width="6" height="6" fill="#c34513"/>
+<rect x="497" y="151" width="6" height="6" fill="#c34513"/>
+<rect x="545" y="151" width="6" height="6" fill="#c34513"/>
+<rect x="593" y="151" width="6" height="6" fill="#c34513"/>
+<rect x="641" y="151" width="6" height="6" fill="#c34513"/>
+<rect x="689" y="151" width="6" height="6" fill="#c34513"/>
+<rect x="737" y="112" width="6" height="6" fill="#c34513"/>
+<rect x="785" y="112" width="6" height="6" fill="#c34513"/>
+<rect x="833" y="112" width="6" height="6" fill="#c34513"/>
+<rect x="881" y="112" width="6" height="6" fill="#c34513"/>
+<rect x="255" y="71" width="6" height="6" fill="#c34513"/>
+<path d="M441 74L473 74" stroke="#0c7564" stroke-width="3"/>
+<text x="483" y="79" >Rigid recoding of left first · new alphabet</text>
+<path d="M68 388H116V388H164V388H212V388H260V388H308V388H356V388H404V388H452V388H500V388H548V388H596V388H644V388H692V388H740V388H788V388H836V388H884V388" stroke="#0c7564" stroke-width="3" fill="none"/>
+<circle cx="68" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="116" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="164" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="212" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="260" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="308" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="356" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="404" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="452" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="500" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="548" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="596" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="644" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="692" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="740" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="788" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="836" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="884" cy="388" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+<circle cx="457" cy="74" r="5" fill="#fbfbf7" stroke="#0c7564" stroke-width="2"/>
+</g></svg>

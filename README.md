@@ -4,7 +4,17 @@ A leave-one-page-out experiment on 18 pages of Japanese mathematical prose. Can 
 
 Keeping **two nearby kanji per side** alongside kana raised whole-run top-1 retrieval from **88 to 143 of 641** eligible masks (13.7% to 22.3%). The ten hiragana from the KMNIST class map alone gave **11 of 641** (1.7%). The experiment uses those ten labels as a text filter. It assumes perfect character recognition and uses no images, OCR or neural model.
 
-## Reproduce the scores
+## How many categories does each word need?
+
+A second experiment uses the same pages. On 239 automatically parsed trees, the smallest maximum number of categories per word form reached **8** after eight pages with left dependents attached first, or fifteen with right dependents first. A fixed recoding achieves **1 per output letter** by changing the alphabet and expanding 3,506 tokens to 424,608,476 positions. The observed plateau leaves asymptotic growth open.
+
+[Results, figure and proof](KANAZAWA.md) · [All 18 prefixes](k_results.json) · [Grok audit request](GROK_K.md)
+
+~~~sh
+python3 -B measure_k.py --verify
+~~~
+
+## Reproduce the masked retrieval scores
 
 Use Python 3.10 or later. The standard library is sufficient. After cloning, all checks run offline.
 

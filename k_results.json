@@ -1,0 +1,1709 @@
+{
+  "parse_counts": {
+    "keep": 239,
+    "excluded_tokens": 123,
+    "forest": 11,
+    "empty": 9
+  },
+  "prefixes": [
+    {
+      "n": 1,
+      "through_page": 2,
+      "tokens": 237,
+      "forms": 109,
+      "trees": 19,
+      "LR": {
+        "minimum": 3,
+        "fixed_S": 4,
+        "form_types": 131,
+        "changed_residuals": 4,
+        "lower": {
+          "k": 3,
+          "word": 32,
+          "maximal_paths": [
+            "L$",
+            "LLR$",
+            "R"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 2,
+        "fixed_S": 4,
+        "form_types": 126,
+        "changed_residuals": 11,
+        "lower": {
+          "k": 2,
+          "word": 32,
+          "maximal_paths": [
+            "L$",
+            "RLL$"
+          ],
+          "cycle": null
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 29,
+        "binary_rules": 28,
+        "continuations": 128,
+        "gnf_productions": 22970,
+        "max_roles": 715,
+        "verified_tokens": 237,
+        "max_block": 29431,
+        "alphabet": 931449,
+        "encoded_tokens": 2721135,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 35,
+        "distinct": 31,
+        "left": 30,
+        "right": 20,
+        "minimum": 1,
+        "rectangles": 19,
+        "rigid": {
+          "surface_pairs": 600,
+          "positive_pairs": 31,
+          "negative_pairs": 569,
+          "chart_patterns": 2,
+          "rigid_k": 1,
+          "output_alphabet": 150,
+          "block_length_histogram": {
+            "L": {
+              "3": 30
+            },
+            "R": {
+              "3": 20
+            }
+          },
+          "encoded_positions_distinct_edges": 186
+        }
+      }
+    },
+    {
+      "n": 2,
+      "through_page": 3,
+      "tokens": 472,
+      "forms": 165,
+      "trees": 30,
+      "LR": {
+        "minimum": 4,
+        "fixed_S": 5,
+        "form_types": 213,
+        "changed_residuals": 2,
+        "lower": {
+          "k": 4,
+          "word": 101,
+          "maximal_paths": [
+            "LLLR",
+            "LLR",
+            "LRR",
+            "R"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 3,
+        "fixed_S": 5,
+        "form_types": 212,
+        "changed_residuals": 12,
+        "lower": {
+          "k": 3,
+          "word": 32,
+          "maximal_paths": [
+            "L$",
+            "LL",
+            "RLL$"
+          ],
+          "cycle": null
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 39,
+        "binary_rules": 38,
+        "continuations": 193,
+        "gnf_productions": 54007,
+        "max_roles": 1102,
+        "verified_tokens": 472,
+        "max_block": 45313,
+        "alphabet": 2190599,
+        "encoded_tokens": 9692970,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 69,
+        "distinct": 60,
+        "left": 46,
+        "right": 30,
+        "minimum": 2,
+        "rectangles": 25,
+        "rigid": {
+          "surface_pairs": 1380,
+          "positive_pairs": 60,
+          "negative_pairs": 1320,
+          "chart_patterns": 11,
+          "rigid_k": 1,
+          "output_alphabet": 554,
+          "block_length_histogram": {
+            "L": {
+              "3": 41,
+              "41": 5
+            },
+            "R": {
+              "3": 26,
+              "37": 4
+            }
+          },
+          "encoded_positions_distinct_edges": 1474
+        }
+      }
+    },
+    {
+      "n": 3,
+      "through_page": 4,
+      "tokens": 694,
+      "forms": 225,
+      "trees": 42,
+      "LR": {
+        "minimum": 4,
+        "fixed_S": 5,
+        "form_types": 305,
+        "changed_residuals": 2,
+        "lower": {
+          "k": 4,
+          "word": 10,
+          "maximal_paths": [
+            "LLLRR",
+            "LLR",
+            "LR",
+            "R"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 3,
+        "fixed_S": 5,
+        "form_types": 300,
+        "changed_residuals": 22,
+        "lower": {
+          "k": 3,
+          "word": 32,
+          "maximal_paths": [
+            "L$",
+            "LL",
+            "RLL$"
+          ],
+          "cycle": null
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 45,
+        "binary_rules": 44,
+        "continuations": 241,
+        "gnf_productions": 98075,
+        "max_roles": 1465,
+        "verified_tokens": 694,
+        "max_block": 60331,
+        "alphabet": 3985949,
+        "encoded_tokens": 20236958,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 112,
+        "distinct": 95,
+        "left": 72,
+        "right": 40,
+        "minimum": 2,
+        "rectangles": 41,
+        "rigid": {
+          "surface_pairs": 2880,
+          "positive_pairs": 95,
+          "negative_pairs": 2785,
+          "chart_patterns": 13,
+          "rigid_k": 1,
+          "output_alphabet": 1200,
+          "block_length_histogram": {
+            "L": {
+              "3": 60,
+              "41": 12
+            },
+            "R": {
+              "3": 28,
+              "37": 12
+            }
+          },
+          "encoded_positions_distinct_edges": 3920
+        }
+      }
+    },
+    {
+      "n": 4,
+      "through_page": 5,
+      "tokens": 981,
+      "forms": 283,
+      "trees": 59,
+      "LR": {
+        "minimum": 5,
+        "fixed_S": 6,
+        "form_types": 405,
+        "changed_residuals": 1,
+        "lower": {
+          "k": 5,
+          "word": 143,
+          "maximal_paths": [
+            "LLLL$",
+            "LLLLR",
+            "LLLR",
+            "LR",
+            "R"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 4,
+        "fixed_S": 6,
+        "form_types": 401,
+        "changed_residuals": 9,
+        "lower": {
+          "k": 4,
+          "word": 47,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "RL$",
+            "RLL$"
+          ],
+          "cycle": null
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 40,
+        "binary_rules": 39,
+        "continuations": 209,
+        "gnf_productions": 106089,
+        "max_roles": 1292,
+        "verified_tokens": 981,
+        "max_block": 53121,
+        "alphabet": 4306039,
+        "encoded_tokens": 24844373,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 163,
+        "distinct": 134,
+        "left": 100,
+        "right": 50,
+        "minimum": 2,
+        "rectangles": 48,
+        "rigid": {
+          "surface_pairs": 5000,
+          "positive_pairs": 134,
+          "negative_pairs": 4866,
+          "chart_patterns": 13,
+          "rigid_k": 1,
+          "output_alphabet": 1576,
+          "block_length_histogram": {
+            "L": {
+              "3": 82,
+              "41": 18
+            },
+            "R": {
+              "3": 37,
+              "37": 13
+            }
+          },
+          "encoded_positions_distinct_edges": 5476
+        }
+      }
+    },
+    {
+      "n": 5,
+      "through_page": 6,
+      "tokens": 1281,
+      "forms": 349,
+      "trees": 76,
+      "LR": {
+        "minimum": 5,
+        "fixed_S": 6,
+        "form_types": 505,
+        "changed_residuals": 6,
+        "lower": {
+          "k": 5,
+          "word": 143,
+          "maximal_paths": [
+            "LLLL$",
+            "LLLLR",
+            "LLLR",
+            "LR",
+            "R"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 4,
+        "fixed_S": 6,
+        "form_types": 499,
+        "changed_residuals": 16,
+        "lower": {
+          "k": 4,
+          "word": 47,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "RL$",
+            "RLL$"
+          ],
+          "cycle": null
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 49,
+        "binary_rules": 48,
+        "continuations": 312,
+        "gnf_productions": 167831,
+        "max_roles": 1762,
+        "verified_tokens": 1281,
+        "max_block": 72673,
+        "alphabet": 6845819,
+        "encoded_tokens": 44273165,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 223,
+        "distinct": 175,
+        "left": 134,
+        "right": 64,
+        "minimum": 3,
+        "rectangles": 64,
+        "rigid": {
+          "surface_pairs": 8576,
+          "positive_pairs": 175,
+          "negative_pairs": 8401,
+          "chart_patterns": 38,
+          "rigid_k": 1,
+          "output_alphabet": 2186,
+          "block_length_histogram": {
+            "L": {
+              "3": 114,
+              "41": 16,
+              "79": 4
+            },
+            "R": {
+              "3": 48,
+              "37": 12,
+              "71": 4
+            }
+          },
+          "encoded_positions_distinct_edges": 8708
+        }
+      }
+    },
+    {
+      "n": 6,
+      "through_page": 7,
+      "tokens": 1447,
+      "forms": 379,
+      "trees": 82,
+      "LR": {
+        "minimum": 5,
+        "fixed_S": 6,
+        "form_types": 563,
+        "changed_residuals": 9,
+        "lower": {
+          "k": 5,
+          "word": 44,
+          "maximal_paths": [
+            "L$",
+            "LLLR",
+            "LLR",
+            "LR",
+            "R"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 5,
+        "fixed_S": 6,
+        "form_types": 563,
+        "changed_residuals": 7,
+        "lower": {
+          "k": 5,
+          "word": 47,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "RL$",
+            "RLL$",
+            "RRLLL"
+          ],
+          "cycle": null
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 58,
+        "binary_rules": 57,
+        "continuations": 495,
+        "gnf_productions": 330902,
+        "max_roles": 3262,
+        "verified_tokens": 1447,
+        "max_block": 135081,
+        "alphabet": 13567401,
+        "encoded_tokens": 82835701,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 251,
+        "distinct": 198,
+        "left": 150,
+        "right": 70,
+        "minimum": 3,
+        "rectangles": 68,
+        "rigid": {
+          "surface_pairs": 10500,
+          "positive_pairs": 198,
+          "negative_pairs": 10302,
+          "chart_patterns": 22,
+          "rigid_k": 1,
+          "output_alphabet": 2302,
+          "block_length_histogram": {
+            "L": {
+              "3": 124,
+              "41": 24,
+              "79": 2
+            },
+            "R": {
+              "3": 53,
+              "37": 17
+            }
+          },
+          "encoded_positions_distinct_edges": 7782
+        }
+      }
+    },
+    {
+      "n": 7,
+      "through_page": 8,
+      "tokens": 1602,
+      "forms": 394,
+      "trees": 97,
+      "LR": {
+        "minimum": 5,
+        "fixed_S": 7,
+        "form_types": 609,
+        "changed_residuals": 17,
+        "lower": {
+          "k": 5,
+          "word": 44,
+          "maximal_paths": [
+            "L$",
+            "LLLR",
+            "LLR",
+            "LR",
+            "R"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 5,
+        "fixed_S": 7,
+        "form_types": 610,
+        "changed_residuals": 11,
+        "lower": {
+          "k": 5,
+          "word": 47,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "RL$",
+            "RLL$",
+            "RRLLL"
+          ],
+          "cycle": null
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 81,
+        "binary_rules": 80,
+        "continuations": 922,
+        "gnf_productions": 578744,
+        "max_roles": 5074,
+        "verified_tokens": 1602,
+        "max_block": 209581,
+        "alphabet": 23682106,
+        "encoded_tokens": 167028436,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 272,
+        "distinct": 207,
+        "left": 157,
+        "right": 73,
+        "minimum": 3,
+        "rectangles": 71,
+        "rigid": {
+          "surface_pairs": 11461,
+          "positive_pairs": 207,
+          "negative_pairs": 11254,
+          "chart_patterns": 28,
+          "rigid_k": 1,
+          "output_alphabet": 2396,
+          "block_length_histogram": {
+            "L": {
+              "3": 131,
+              "41": 25,
+              "79": 1
+            },
+            "R": {
+              "3": 54,
+              "37": 18,
+              "71": 1
+            }
+          },
+          "encoded_positions_distinct_edges": 10038
+        }
+      }
+    },
+    {
+      "n": 8,
+      "through_page": 9,
+      "tokens": 1728,
+      "forms": 404,
+      "trees": 110,
+      "LR": {
+        "minimum": 8,
+        "fixed_S": 9,
+        "form_types": 643,
+        "changed_residuals": 2,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "LLLRRRR",
+            "LLRRR$",
+            "LLRRRR",
+            "LRRR",
+            "RRR"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 7,
+        "fixed_S": 9,
+        "form_types": 642,
+        "changed_residuals": 4,
+        "lower": {
+          "k": 7,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "RLLL",
+            "RRRLL$",
+            "RRRRLLL"
+          ],
+          "cycle": [
+            1636,
+            1631,
+            4
+          ]
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 53,
+        "binary_rules": 52,
+        "continuations": 340,
+        "gnf_productions": 274348,
+        "max_roles": 3097,
+        "verified_tokens": 1728,
+        "max_block": 127979,
+        "alphabet": 11199470,
+        "encoded_tokens": 84607292,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 293,
+        "distinct": 219,
+        "left": 164,
+        "right": 74,
+        "minimum": 3,
+        "rectangles": 73,
+        "rigid": {
+          "surface_pairs": 12136,
+          "positive_pairs": 219,
+          "negative_pairs": 11917,
+          "chart_patterns": 27,
+          "rigid_k": 1,
+          "output_alphabet": 2636,
+          "block_length_histogram": {
+            "L": {
+              "3": 135,
+              "41": 28,
+              "79": 1
+            },
+            "R": {
+              "3": 54,
+              "37": 17,
+              "71": 3
+            }
+          },
+          "encoded_positions_distinct_edges": 10088
+        }
+      }
+    },
+    {
+      "n": 9,
+      "through_page": 10,
+      "tokens": 1890,
+      "forms": 425,
+      "trees": 121,
+      "LR": {
+        "minimum": 8,
+        "fixed_S": 9,
+        "form_types": 683,
+        "changed_residuals": 2,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "LLLRRRR",
+            "LLRRR$",
+            "LLRRRR",
+            "LRRR",
+            "RRR"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 7,
+        "fixed_S": 9,
+        "form_types": 681,
+        "changed_residuals": 7,
+        "lower": {
+          "k": 7,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "RLLL",
+            "RRRLL$",
+            "RRRRLLL"
+          ],
+          "cycle": [
+            1636,
+            1631,
+            4
+          ]
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 53,
+        "binary_rules": 52,
+        "continuations": 340,
+        "gnf_productions": 289207,
+        "max_roles": 3098,
+        "verified_tokens": 1890,
+        "max_block": 128013,
+        "alphabet": 11804567,
+        "encoded_tokens": 93402492,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 316,
+        "distinct": 232,
+        "left": 172,
+        "right": 80,
+        "minimum": 3,
+        "rectangles": 77,
+        "rigid": {
+          "surface_pairs": 13760,
+          "positive_pairs": 232,
+          "negative_pairs": 13528,
+          "chart_patterns": 27,
+          "rigid_k": 1,
+          "output_alphabet": 2872,
+          "block_length_histogram": {
+            "L": {
+              "3": 138,
+              "41": 32,
+              "79": 2
+            },
+            "R": {
+              "3": 59,
+              "37": 20,
+              "71": 1
+            }
+          },
+          "encoded_positions_distinct_edges": 10842
+        }
+      }
+    },
+    {
+      "n": 10,
+      "through_page": 11,
+      "tokens": 2117,
+      "forms": 443,
+      "trees": 137,
+      "LR": {
+        "minimum": 8,
+        "fixed_S": 10,
+        "form_types": 725,
+        "changed_residuals": 3,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "LLLRRRR",
+            "LLRRR$",
+            "LLRRRR",
+            "LRRR",
+            "RRR"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 7,
+        "fixed_S": 10,
+        "form_types": 722,
+        "changed_residuals": 9,
+        "lower": {
+          "k": 7,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "RLLL",
+            "RRRLL$",
+            "RRRRLLL"
+          ],
+          "cycle": [
+            1636,
+            1631,
+            4
+          ]
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 65,
+        "binary_rules": 64,
+        "continuations": 585,
+        "gnf_productions": 477759,
+        "max_roles": 4798,
+        "verified_tokens": 2117,
+        "max_block": 198501,
+        "alphabet": 19507627,
+        "encoded_tokens": 165920015,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 345,
+        "distinct": 248,
+        "left": 182,
+        "right": 83,
+        "minimum": 3,
+        "rectangles": 79,
+        "rigid": {
+          "surface_pairs": 15106,
+          "positive_pairs": 248,
+          "negative_pairs": 14858,
+          "chart_patterns": 34,
+          "rigid_k": 1,
+          "output_alphabet": 3131,
+          "block_length_histogram": {
+            "L": {
+              "3": 145,
+              "41": 34,
+              "79": 3
+            },
+            "R": {
+              "3": 62,
+              "37": 18,
+              "71": 3
+            }
+          },
+          "encoded_positions_distinct_edges": 12486
+        }
+      }
+    },
+    {
+      "n": 11,
+      "through_page": 12,
+      "tokens": 2251,
+      "forms": 465,
+      "trees": 144,
+      "LR": {
+        "minimum": 8,
+        "fixed_S": 10,
+        "form_types": 766,
+        "changed_residuals": 3,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "LLLRRRR",
+            "LLRRR$",
+            "LLRRRR",
+            "LRRR",
+            "RRR"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 7,
+        "fixed_S": 10,
+        "form_types": 763,
+        "changed_residuals": 9,
+        "lower": {
+          "k": 7,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "RLLL",
+            "RRRLL$",
+            "RRRRLLL"
+          ],
+          "cycle": [
+            1636,
+            1631,
+            4
+          ]
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 65,
+        "binary_rules": 64,
+        "continuations": 585,
+        "gnf_productions": 498690,
+        "max_roles": 4798,
+        "verified_tokens": 2251,
+        "max_block": 198501,
+        "alphabet": 20362975,
+        "encoded_tokens": 177224393,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 366,
+        "distinct": 266,
+        "left": 195,
+        "right": 85,
+        "minimum": 3,
+        "rectangles": 81,
+        "rigid": {
+          "surface_pairs": 16575,
+          "positive_pairs": 266,
+          "negative_pairs": 16309,
+          "chart_patterns": 29,
+          "rigid_k": 1,
+          "output_alphabet": 3278,
+          "block_length_histogram": {
+            "L": {
+              "3": 157,
+              "41": 36,
+              "79": 2
+            },
+            "R": {
+              "3": 60,
+              "37": 23,
+              "71": 2
+            }
+          },
+          "encoded_positions_distinct_edges": 13206
+        }
+      }
+    },
+    {
+      "n": 12,
+      "through_page": 13,
+      "tokens": 2447,
+      "forms": 492,
+      "trees": 161,
+      "LR": {
+        "minimum": 8,
+        "fixed_S": 10,
+        "form_types": 831,
+        "changed_residuals": 3,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "LLLRRRR",
+            "LLRRR$",
+            "LLRRRR",
+            "LRRR",
+            "RRR"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 7,
+        "fixed_S": 10,
+        "form_types": 828,
+        "changed_residuals": 10,
+        "lower": {
+          "k": 7,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "RLLL",
+            "RRRLL$",
+            "RRRRLLL"
+          ],
+          "cycle": [
+            1636,
+            1631,
+            4
+          ]
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 65,
+        "binary_rules": 64,
+        "continuations": 585,
+        "gnf_productions": 534821,
+        "max_roles": 4798,
+        "verified_tokens": 2447,
+        "max_block": 198501,
+        "alphabet": 21840238,
+        "encoded_tokens": 196127385,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 391,
+        "distinct": 283,
+        "left": 206,
+        "right": 86,
+        "minimum": 3,
+        "rectangles": 82,
+        "rigid": {
+          "surface_pairs": 17716,
+          "positive_pairs": 283,
+          "negative_pairs": 17433,
+          "chart_patterns": 31,
+          "rigid_k": 1,
+          "output_alphabet": 3496,
+          "block_length_histogram": {
+            "L": {
+              "3": 166,
+              "41": 37,
+              "79": 3
+            },
+            "R": {
+              "3": 60,
+              "37": 23,
+              "71": 3
+            }
+          },
+          "encoded_positions_distinct_edges": 14822
+        }
+      }
+    },
+    {
+      "n": 13,
+      "through_page": 14,
+      "tokens": 2585,
+      "forms": 507,
+      "trees": 172,
+      "LR": {
+        "minimum": 8,
+        "fixed_S": 10,
+        "form_types": 872,
+        "changed_residuals": 3,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "LLLRRRR",
+            "LLRRR$",
+            "LLRRRR",
+            "LRRR",
+            "RRR"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 7,
+        "fixed_S": 10,
+        "form_types": 869,
+        "changed_residuals": 10,
+        "lower": {
+          "k": 7,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "RLLL",
+            "RRRLL$",
+            "RRRRLLL"
+          ],
+          "cycle": [
+            1636,
+            1631,
+            4
+          ]
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 65,
+        "binary_rules": 64,
+        "continuations": 585,
+        "gnf_productions": 555306,
+        "max_roles": 5724,
+        "verified_tokens": 2585,
+        "max_block": 237745,
+        "alphabet": 22674761,
+        "encoded_tokens": 208218723,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 414,
+        "distinct": 298,
+        "left": 219,
+        "right": 87,
+        "minimum": 3,
+        "rectangles": 83,
+        "rigid": {
+          "surface_pairs": 19053,
+          "positive_pairs": 298,
+          "negative_pairs": 18755,
+          "chart_patterns": 30,
+          "rigid_k": 1,
+          "output_alphabet": 3538,
+          "block_length_histogram": {
+            "L": {
+              "3": 178,
+              "41": 39,
+              "79": 2
+            },
+            "R": {
+              "3": 62,
+              "37": 21,
+              "71": 4
+            }
+          },
+          "encoded_positions_distinct_edges": 16034
+        }
+      }
+    },
+    {
+      "n": 14,
+      "through_page": 15,
+      "tokens": 2669,
+      "forms": 514,
+      "trees": 179,
+      "LR": {
+        "minimum": 8,
+        "fixed_S": 10,
+        "form_types": 892,
+        "changed_residuals": 3,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "LLLRRRR",
+            "LLRRR$",
+            "LLRRRR",
+            "LRRR",
+            "RRR"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 7,
+        "fixed_S": 10,
+        "form_types": 890,
+        "changed_residuals": 11,
+        "lower": {
+          "k": 7,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "RLLL",
+            "RRRLL$",
+            "RRRRLLL"
+          ],
+          "cycle": [
+            1636,
+            1631,
+            4
+          ]
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 65,
+        "binary_rules": 64,
+        "continuations": 585,
+        "gnf_productions": 562950,
+        "max_roles": 5725,
+        "verified_tokens": 2669,
+        "max_block": 237779,
+        "alphabet": 22985204,
+        "encoded_tokens": 215467355,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 425,
+        "distinct": 307,
+        "left": 225,
+        "right": 91,
+        "minimum": 3,
+        "rectangles": 90,
+        "rigid": {
+          "surface_pairs": 20475,
+          "positive_pairs": 307,
+          "negative_pairs": 20168,
+          "chart_patterns": 39,
+          "rigid_k": 1,
+          "output_alphabet": 3666,
+          "block_length_histogram": {
+            "L": {
+              "3": 187,
+              "41": 34,
+              "79": 4
+            },
+            "R": {
+              "3": 65,
+              "37": 19,
+              "71": 7
+            }
+          },
+          "encoded_positions_distinct_edges": 20336
+        }
+      }
+    },
+    {
+      "n": 15,
+      "through_page": 16,
+      "tokens": 2904,
+      "forms": 546,
+      "trees": 196,
+      "LR": {
+        "minimum": 8,
+        "fixed_S": 12,
+        "form_types": 952,
+        "changed_residuals": 5,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "LLLRRRR",
+            "LLRRR$",
+            "LLRRRR",
+            "LRRR",
+            "RRR"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 8,
+        "fixed_S": 12,
+        "form_types": 953,
+        "changed_residuals": 8,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "RLLL",
+            "RRLL",
+            "RRRLL$",
+            "RRRRLLL"
+          ],
+          "cycle": [
+            1636,
+            1631,
+            4
+          ]
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 67,
+        "binary_rules": 66,
+        "continuations": 585,
+        "gnf_productions": 590004,
+        "max_roles": 5725,
+        "verified_tokens": 2904,
+        "max_block": 237779,
+        "alphabet": 24093102,
+        "encoded_tokens": 234501806,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 471,
+        "distinct": 347,
+        "left": 248,
+        "right": 96,
+        "minimum": 3,
+        "rectangles": 98,
+        "rigid": {
+          "surface_pairs": 23808,
+          "positive_pairs": 347,
+          "negative_pairs": 23461,
+          "chart_patterns": 41,
+          "rigid_k": 1,
+          "output_alphabet": 4266,
+          "block_length_histogram": {
+            "L": {
+              "3": 203,
+              "41": 38,
+              "79": 7
+            },
+            "R": {
+              "3": 69,
+              "37": 17,
+              "71": 10
+            }
+          },
+          "encoded_positions_distinct_edges": 24744
+        }
+      }
+    },
+    {
+      "n": 16,
+      "through_page": 17,
+      "tokens": 3114,
+      "forms": 560,
+      "trees": 216,
+      "LR": {
+        "minimum": 8,
+        "fixed_S": 12,
+        "form_types": 1003,
+        "changed_residuals": 6,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "LLLRRRR",
+            "LLRRR$",
+            "LLRRRR",
+            "LRRR",
+            "RRR"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 8,
+        "fixed_S": 12,
+        "form_types": 1004,
+        "changed_residuals": 9,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "RLLL",
+            "RRLL",
+            "RRRLL$",
+            "RRRRLLL"
+          ],
+          "cycle": [
+            1636,
+            1631,
+            4
+          ]
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 70,
+        "binary_rules": 69,
+        "continuations": 615,
+        "gnf_productions": 640058,
+        "max_roles": 6021,
+        "verified_tokens": 3114,
+        "max_block": 250067,
+        "alphabet": 26141120,
+        "encoded_tokens": 265275182,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 496,
+        "distinct": 368,
+        "left": 259,
+        "right": 100,
+        "minimum": 3,
+        "rectangles": 98,
+        "rigid": {
+          "surface_pairs": 25900,
+          "positive_pairs": 368,
+          "negative_pairs": 25532,
+          "chart_patterns": 41,
+          "rigid_k": 1,
+          "output_alphabet": 4517,
+          "block_length_histogram": {
+            "L": {
+              "3": 209,
+              "41": 39,
+              "79": 11
+            },
+            "R": {
+              "3": 72,
+              "37": 23,
+              "71": 5
+            }
+          },
+          "encoded_positions_distinct_edges": 24536
+        }
+      }
+    },
+    {
+      "n": 17,
+      "through_page": 18,
+      "tokens": 3311,
+      "forms": 586,
+      "trees": 229,
+      "LR": {
+        "minimum": 8,
+        "fixed_S": 12,
+        "form_types": 1053,
+        "changed_residuals": 8,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "LLLRRRR",
+            "LLRRR$",
+            "LLRRRR",
+            "LRRR",
+            "RRR"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 8,
+        "fixed_S": 12,
+        "form_types": 1053,
+        "changed_residuals": 12,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "RLLL",
+            "RRLL",
+            "RRRLL$",
+            "RRRRLLL"
+          ],
+          "cycle": [
+            1636,
+            1631,
+            4
+          ]
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 77,
+        "binary_rules": 76,
+        "continuations": 691,
+        "gnf_productions": 766880,
+        "max_roles": 6991,
+        "verified_tokens": 3311,
+        "max_block": 290467,
+        "alphabet": 31345366,
+        "encoded_tokens": 327887735,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 529,
+        "distinct": 394,
+        "left": 274,
+        "right": 101,
+        "minimum": 3,
+        "rectangles": 101,
+        "rigid": {
+          "surface_pairs": 27674,
+          "positive_pairs": 394,
+          "negative_pairs": 27280,
+          "chart_patterns": 47,
+          "rigid_k": 1,
+          "output_alphabet": 5035,
+          "block_length_histogram": {
+            "L": {
+              "3": 219,
+              "41": 42,
+              "79": 13
+            },
+            "R": {
+              "3": 71,
+              "37": 21,
+              "71": 9
+            }
+          },
+          "encoded_positions_distinct_edges": 28038
+        }
+      }
+    },
+    {
+      "n": 18,
+      "through_page": 19,
+      "tokens": 3506,
+      "forms": 600,
+      "trees": 239,
+      "LR": {
+        "minimum": 8,
+        "fixed_S": 13,
+        "form_types": 1088,
+        "changed_residuals": 17,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "LLLRRRR",
+            "LLRRR$",
+            "LLRRRR",
+            "LRRR",
+            "RRR"
+          ],
+          "cycle": null
+        }
+      },
+      "RL": {
+        "minimum": 8,
+        "fixed_S": 13,
+        "form_types": 1088,
+        "changed_residuals": 19,
+        "lower": {
+          "k": 8,
+          "word": 267,
+          "maximal_paths": [
+            "LL$",
+            "LLL$",
+            "LLLLLL",
+            "RLLL",
+            "RRLL",
+            "RRRLL$",
+            "RRRRLLL"
+          ],
+          "cycle": [
+            1636,
+            1631,
+            4
+          ]
+        }
+      },
+      "rigid_LR": {
+        "binary_nonterminals": 90,
+        "binary_rules": 89,
+        "continuations": 884,
+        "gnf_productions": 949146,
+        "max_roles": 8528,
+        "verified_tokens": 3506,
+        "max_block": 354433,
+        "alphabet": 38814574,
+        "encoded_tokens": 424608476,
+        "rigid_k": 1
+      },
+      "pairs": {
+        "tokens": 564,
+        "distinct": 414,
+        "left": 282,
+        "right": 105,
+        "minimum": 3,
+        "rectangles": 105,
+        "rigid": {
+          "surface_pairs": 29610,
+          "positive_pairs": 414,
+          "negative_pairs": 29196,
+          "chart_patterns": 45,
+          "rigid_k": 1,
+          "output_alphabet": 5367,
+          "block_length_histogram": {
+            "L": {
+              "3": 223,
+              "41": 44,
+              "79": 15
+            },
+            "R": {
+              "3": 74,
+              "37": 21,
+              "71": 10
+            }
+          },
+          "encoded_positions_distinct_edges": 31582
+        }
+      }
+    }
+  ],
+  "LR_subsets": {
+    "printed_pages": [
+      5,
+      8,
+      9
+    ],
+    "lower": {
+      "k": 8,
+      "word": 267,
+      "maximal_paths": [
+        "LL$",
+        "LLL$",
+        "LLLLLL",
+        "LLLRRRR",
+        "LLRRR$",
+        "LLRRRR",
+        "LRRR",
+        "RRR"
+      ],
+      "cycle": null
+    },
+    "minimum_after_omitting": {
+      "5": 7,
+      "8": 7,
+      "9": 7
+    },
+    "n_attaining_total": [
+      [
+        1,
+        0,
+        18
+      ],
+      [
+        2,
+        0,
+        153
+      ],
+      [
+        3,
+        1,
+        816
+      ],
+      [
+        4,
+        15,
+        3060
+      ],
+      [
+        5,
+        105,
+        8568
+      ],
+      [
+        6,
+        455,
+        18564
+      ],
+      [
+        7,
+        1365,
+        31824
+      ],
+      [
+        8,
+        3003,
+        43758
+      ],
+      [
+        9,
+        5005,
+        48620
+      ],
+      [
+        10,
+        6435,
+        43758
+      ],
+      [
+        11,
+        6435,
+        31824
+      ],
+      [
+        12,
+        5005,
+        18564
+      ],
+      [
+        13,
+        3003,
+        8568
+      ],
+      [
+        14,
+        1365,
+        3060
+      ],
+      [
+        15,
+        455,
+        816
+      ],
+      [
+        16,
+        105,
+        153
+      ],
+      [
+        17,
+        15,
+        18
+      ],
+      [
+        18,
+        1,
+        1
+      ]
+    ]
+  }
+}
