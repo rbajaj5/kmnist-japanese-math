@@ -49,6 +49,10 @@ class Compiler:
         goals = {S} | {b for p, z, b in rules}
         pairs = sorted((x, a) for x in cats for a in up[x] if a in goals)
         self.cont = {pair: i+1 for i, pair in enumerate(pairs)}
+        self._build_roles(goals)
+
+    def _build_roles(self, goals):
+        cats, rules = self.cats, self.rules
         # Nonterminal 0 denotes the fresh start. Other integers name K[X,A].
         # Each lexical role stores the RHS stack in reverse order.
         @lru_cache(None)

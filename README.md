@@ -4,6 +4,17 @@ A leave-one-page-out experiment on 18 pages of Japanese mathematical prose. Can 
 
 Keeping **two nearby kanji per side** alongside kana raised whole-run top-1 retrieval from **88 to 143 of 641** eligible masks (13.7% to 22.3%). The ten hiragana from the KMNIST class map alone gave **11 of 641** (1.7%). The experiment uses those ten labels as a text filter. It assumes perfect character recognition and uses no images, OCR or neural model.
 
+## Does the minimum keep growing?
+
+The 18-page plateau at **8** breaks. The 30 additional mathematical PDFs alone require **26** categories per form at the maximum. Both attachment orders reach **28** on 133,706 tokens from 71 sources. Removing any one source leaves the minimum at 26 or higher. The entire finite sample leaves divergence open.
+
+[Extended results and figure](WIDER.md) · [Source coverage](corpus.json) · [Prefix data](growth.csv) · [Grok audit instructions](GROK_WIDER.md)
+
+~~~sh
+python3 -B check_28.py
+python3 -B growth.py --verify
+~~~
+
 ## How many categories does each word need?
 
 A second experiment uses the same pages. On 239 automatically parsed trees, the smallest maximum number of categories per word form reached **8** after eight pages with left dependents attached first, or fifteen with right dependents first. A fixed recoding achieves **1 per output letter** by changing the alphabet and expanding 3,506 tokens to 424,608,476 positions. The observed plateau leaves asymptotic growth open.

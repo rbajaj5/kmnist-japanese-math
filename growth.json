@@ -1,0 +1,3299 @@
+{
+  "endpoints": [
+    {
+      "n": 18,
+      "source": "base",
+      "unit": 19,
+      "group": "baseline",
+      "trees": 239,
+      "tokens": 3506,
+      "forms": 600,
+      "counts": {
+        "keep": 239,
+        "excluded_tokens": 123,
+        "forest": 11,
+        "empty": 9
+      },
+      "LR": 8,
+      "all_S": 13,
+      "rigid_LR": {
+        "binary_nonterminals": 90,
+        "binary_rules": 89,
+        "continuations": 884,
+        "gnf_productions": 949146,
+        "max_roles": 8528,
+        "verified_tokens": 3506,
+        "max_block": 354433,
+        "alphabet": 38814574,
+        "encoded_tokens": 424608476,
+        "rigid_k": 1
+      },
+      "RL": 8
+    },
+    {
+      "n": 341,
+      "source": "47",
+      "unit": 12,
+      "group": "papers",
+      "trees": 5332,
+      "tokens": 68477,
+      "forms": 3097,
+      "counts": {
+        "keep": 5332,
+        "excluded_tokens": 2809,
+        "forest": 304,
+        "empty": 564
+      },
+      "LR": 26,
+      "all_S": 33,
+      "rigid_LR": {
+        "binary_nonterminals": 214,
+        "binary_rules": 213,
+        "continuations": 4978,
+        "gnf_productions": 34842722,
+        "max_roles": 64887,
+        "verified_tokens": 68477,
+        "max_block": 2700355,
+        "alphabet": 1436015039,
+        "encoded_tokens": 86025147901,
+        "rigid_k": 1
+      },
+      "RL": 26
+    },
+    {
+      "n": 409,
+      "source": "44",
+      "unit": 17,
+      "group": "editions",
+      "trees": 6417,
+      "tokens": 80007,
+      "forms": 3105,
+      "counts": {
+        "keep": 6417,
+        "excluded_tokens": 3182,
+        "forest": 341,
+        "empty": 631
+      },
+      "LR": 27,
+      "all_S": 34,
+      "rigid_LR": {
+        "binary_nonterminals": 189,
+        "binary_rules": 188,
+        "continuations": 3927,
+        "gnf_productions": 23614045,
+        "max_roles": 44192,
+        "verified_tokens": 80007,
+        "max_block": 1836277,
+        "alphabet": 969362041,
+        "encoded_tokens": 69745028075,
+        "rigid_k": 1
+      },
+      "RL": 26
+    },
+    {
+      "n": 430,
+      "source": "students",
+      "unit": 4,
+      "group": "web",
+      "trees": 6567,
+      "tokens": 83546,
+      "forms": 3199,
+      "counts": {
+        "keep": 6567,
+        "excluded_tokens": 3226,
+        "forest": 345,
+        "empty": 638
+      },
+      "LR": 27,
+      "all_S": 34,
+      "RL": 26
+    },
+    {
+      "n": 463,
+      "source": "blog33",
+      "unit": 1,
+      "group": "blog",
+      "trees": 7666,
+      "tokens": 133706,
+      "forms": 5701,
+      "counts": {
+        "keep": 7666,
+        "excluded_tokens": 3321,
+        "forest": 349,
+        "empty": 644
+      },
+      "LR": 28,
+      "all_S": 36,
+      "rigid_LR": {
+        "binary_nonterminals": 230,
+        "binary_rules": 229,
+        "continuations": 5217,
+        "gnf_productions": 67643102,
+        "max_roles": 72672,
+        "verified_tokens": 133706,
+        "max_block": 3025927,
+        "alphabet": 2789658947,
+        "encoded_tokens": 188677220788,
+        "rigid_k": 1
+      },
+      "RL": 28
+    },
+    {
+      "n": 783,
+      "source": "news",
+      "unit": 320,
+      "group": "news",
+      "trees": 8294,
+      "tokens": 139244,
+      "forms": 5748,
+      "counts": {
+        "keep": 8294,
+        "excluded_tokens": 3469,
+        "forest": 377,
+        "empty": 746
+      },
+      "LR": 28,
+      "all_S": 36,
+      "rigid_LR": {
+        "binary_nonterminals": 233,
+        "binary_rules": 232,
+        "continuations": 5499,
+        "gnf_productions": 71022930,
+        "max_roles": 84635,
+        "verified_tokens": 139244,
+        "max_block": 3527361,
+        "alphabet": 2927794138,
+        "encoded_tokens": 203962646516,
+        "rigid_k": 1
+      },
+      "RL": 28
+    },
+    {
+      "n": 793,
+      "source": "grant2005",
+      "unit": 1,
+      "group": "grants",
+      "trees": 8390,
+      "tokens": 142863,
+      "forms": 5814,
+      "counts": {
+        "keep": 8390,
+        "excluded_tokens": 3469,
+        "forest": 377,
+        "empty": 746
+      },
+      "LR": 28,
+      "all_S": 36,
+      "RL": 28
+    },
+    {
+      "n": 812,
+      "source": "159",
+      "unit": 18,
+      "group": "group",
+      "trees": 8805,
+      "tokens": 153260,
+      "forms": 5989,
+      "counts": {
+        "keep": 8805,
+        "excluded_tokens": 4182,
+        "forest": 418,
+        "empty": 834
+      },
+      "LR": 29,
+      "all_S": 36,
+      "RL": 28
+    },
+    {
+      "n": 843,
+      "source": "161",
+      "unit": 31,
+      "group": "ocr",
+      "trees": 9200,
+      "tokens": 161628,
+      "forms": 6321,
+      "counts": {
+        "keep": 9200,
+        "excluded_tokens": 5107,
+        "forest": 484,
+        "empty": 877
+      },
+      "LR": 31,
+      "all_S": 39,
+      "RL": 31
+    },
+    {
+      "n": 865,
+      "source": "hand219",
+      "unit": 18,
+      "group": "hand",
+      "trees": 9469,
+      "tokens": 163402,
+      "forms": 6349,
+      "counts": {
+        "keep": 9469,
+        "excluded_tokens": 5222,
+        "forest": 509,
+        "empty": 885
+      },
+      "LR": 31,
+      "all_S": 39,
+      "rigid_LR": {
+        "binary_nonterminals": 263,
+        "binary_rules": 262,
+        "continuations": 5810,
+        "gnf_productions": 92215111,
+        "max_roles": 122637,
+        "verified_tokens": 163402,
+        "max_block": 5118259,
+        "alphabet": 3807126353,
+        "encoded_tokens": 295299653094,
+        "rigid_k": 1
+      },
+      "RL": 31
+    }
+  ],
+  "witnesses": {
+    "LR": [
+      {
+        "through": 1,
+        "residuals": 4,
+        "k": 3,
+        "word": 32,
+        "maximal_paths": [
+          "L$",
+          "LLR$",
+          "R"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 3,
+        "residuals": 2,
+        "k": 4,
+        "word": 10,
+        "maximal_paths": [
+          "LLLRR",
+          "LLR",
+          "LR",
+          "R"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 7,
+        "residuals": 17,
+        "k": 5,
+        "word": 44,
+        "maximal_paths": [
+          "L$",
+          "LLLR",
+          "LLR",
+          "LR",
+          "R"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 18,
+        "residuals": 17,
+        "k": 8,
+        "word": 267,
+        "maximal_paths": [
+          "LL$",
+          "LLL$",
+          "LLLLLL",
+          "LLLRRRR",
+          "LLRRR$",
+          "LLRRRR",
+          "LRRR",
+          "RRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 24,
+        "residuals": 107,
+        "k": 8,
+        "word": 47,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLRR",
+          "LLR$",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 25,
+        "residuals": 41,
+        "k": 9,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLRR",
+          "LLR$",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 26,
+        "residuals": 8,
+        "k": 11,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLLLL$",
+          "LLLLLLLRR",
+          "LLLRR",
+          "LLR$",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 27,
+        "residuals": 5,
+        "k": 12,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLLLL$",
+          "LLLLLLLRR",
+          "LLLRR",
+          "LLR$",
+          "LLRR",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 30,
+        "residuals": 6,
+        "k": 13,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLRR",
+          "LLR$",
+          "LLRR",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 31,
+        "residuals": 6,
+        "k": 14,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLRR",
+          "LLR$",
+          "LLRR",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 37,
+        "residuals": 5,
+        "k": 16,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLLLRRR",
+          "LLLLRR",
+          "LLLRR",
+          "LLR$",
+          "LLRR",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 41,
+        "residuals": 7,
+        "k": 17,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLLLRRR",
+          "LLLLRR",
+          "LLLRR",
+          "LLR$",
+          "LLRR",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 47,
+        "residuals": 12,
+        "k": 18,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLLLRRR",
+          "LLLLRR",
+          "LLLRR",
+          "LLR$",
+          "LLRR",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 48,
+        "residuals": 15,
+        "k": 19,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLLLLR$",
+          "LLLLLRRR",
+          "LLLLRR",
+          "LLLRR",
+          "LLR$",
+          "LLRR",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 87,
+        "residuals": 18,
+        "k": 20,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLLLLR$",
+          "LLLLLRRR",
+          "LLLLR$",
+          "LLLLRR",
+          "LLLRR",
+          "LLR$",
+          "LLRR",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 150,
+        "residuals": 29,
+        "k": 21,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLLLLR$",
+          "LLLLLRRR",
+          "LLLLR$",
+          "LLLLRR",
+          "LLLR$",
+          "LLLRR",
+          "LLR$",
+          "LLRR",
+          "LR$",
+          "LRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 157,
+        "residuals": 31,
+        "k": 22,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLLLLR$",
+          "LLLLLRRR",
+          "LLLLR$",
+          "LLLLRRR$",
+          "LLLR$",
+          "LLLRR",
+          "LLR$",
+          "LLRR$",
+          "LR$",
+          "LRRRR",
+          "R"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 167,
+        "residuals": 33,
+        "k": 23,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLLLLR$",
+          "LLLLLRRR",
+          "LLLLR$",
+          "LLLLRRR$",
+          "LLLR$",
+          "LLLRR",
+          "LLR$",
+          "LLRR$",
+          "LR$",
+          "LRRR$",
+          "LRRRR",
+          "R"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 181,
+        "residuals": 31,
+        "k": 24,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLRR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRRR",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 262,
+        "residuals": 41,
+        "k": 25,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLRR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRRR",
+          "R$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 341,
+        "residuals": 88,
+        "k": 26,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLLLLR$",
+          "LLLLLRRR",
+          "LLLLR$",
+          "LLLLRRR$",
+          "LLLR$",
+          "LLLRRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRRRRRR",
+          "LR$",
+          "LRRR$",
+          "LRRRR",
+          "RRR$",
+          "RRRR$"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 348,
+        "residuals": 93,
+        "k": 26,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "LLLLLLLRR",
+          "LLLLLLR$",
+          "LLLLLRRR",
+          "LLLLR$",
+          "LLLLRRR$",
+          "LLLR$",
+          "LLLRRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRRRRRR",
+          "LR$",
+          "LRRR$",
+          "LRRRR",
+          "RRR$",
+          "RRRR$"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 409,
+        "residuals": 81,
+        "k": 27,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 430,
+        "residuals": 83,
+        "k": 27,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 449,
+        "residuals": 112,
+        "k": 27,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 463,
+        "residuals": 109,
+        "k": 28,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRR$",
+          "LLLRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 783,
+        "residuals": 109,
+        "k": 28,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRR$",
+          "LLLRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 793,
+        "residuals": 113,
+        "k": 28,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRR$",
+          "LLLRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 794,
+        "residuals": 113,
+        "k": 28,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRR$",
+          "LLLRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 812,
+        "residuals": 154,
+        "k": 29,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLLRR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRR$",
+          "LLLRRRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 815,
+        "residuals": 162,
+        "k": 29,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLLRR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRR$",
+          "LLLRRRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 836,
+        "residuals": 172,
+        "k": 30,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLLRR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRRR$",
+          "LLLRRRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 843,
+        "residuals": 109,
+        "k": 31,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLLRR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRR$",
+          "LLLRRRR$",
+          "LLLRRRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 865,
+        "residuals": 111,
+        "k": 31,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLLLLLLLLR$",
+          "LLLLLLLLRR$",
+          "LLLLLLLRR$",
+          "LLLLLLR$",
+          "LLLLLLRR$",
+          "LLLLLRR$",
+          "LLLLR$",
+          "LLLLRR$",
+          "LLLLRRR$",
+          "LLLLRRRR",
+          "LLLR$",
+          "LLLRR$",
+          "LLLRRR$",
+          "LLLRRRR$",
+          "LLLRRRRRRR",
+          "LLR$",
+          "LLRR$",
+          "LLRRR$",
+          "LLRRRRR$",
+          "LLRRRRRRR$",
+          "LR$",
+          "LRR$",
+          "LRRR$",
+          "LRRRR$",
+          "LRRRRR",
+          "R$",
+          "RR$",
+          "RRRRR"
+        ],
+        "cycle": null
+      }
+    ],
+    "RL": [
+      {
+        "through": 1,
+        "residuals": 11,
+        "k": 2,
+        "word": 32,
+        "maximal_paths": [
+          "L$",
+          "RLL$"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 3,
+        "residuals": 22,
+        "k": 3,
+        "word": 32,
+        "maximal_paths": [
+          "L$",
+          "LL",
+          "RLL$"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 5,
+        "residuals": 16,
+        "k": 4,
+        "word": 47,
+        "maximal_paths": [
+          "LL$",
+          "LLL$",
+          "RL$",
+          "RLL$"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 7,
+        "residuals": 11,
+        "k": 5,
+        "word": 47,
+        "maximal_paths": [
+          "LL$",
+          "LLL$",
+          "RL$",
+          "RLL$",
+          "RRLLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 14,
+        "residuals": 11,
+        "k": 7,
+        "word": 267,
+        "maximal_paths": [
+          "LL$",
+          "LLL$",
+          "LLLLLL",
+          "RLLL",
+          "RRRLL$",
+          "RRRRLLL"
+        ],
+        "cycle": [
+          1636,
+          1631,
+          4
+        ]
+      },
+      {
+        "through": 18,
+        "residuals": 19,
+        "k": 8,
+        "word": 267,
+        "maximal_paths": [
+          "LL$",
+          "LLL$",
+          "LLLLLL",
+          "RLLL",
+          "RRLL",
+          "RRRLL$",
+          "RRRRLLL"
+        ],
+        "cycle": [
+          1636,
+          1631,
+          4
+        ]
+      },
+      {
+        "through": 23,
+        "residuals": 62,
+        "k": 8,
+        "word": 47,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL",
+          "RRLLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 24,
+        "residuals": 48,
+        "k": 9,
+        "word": 47,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL",
+          "RRLLL",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 25,
+        "residuals": 18,
+        "k": 10,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL",
+          "RRLLL",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 27,
+        "residuals": 10,
+        "k": 11,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL",
+          "RRLLLLLLL",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 30,
+        "residuals": 10,
+        "k": 12,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL",
+          "RRLLLLLLL",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 31,
+        "residuals": 9,
+        "k": 13,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL",
+          "RRLLLLLLL",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 37,
+        "residuals": 13,
+        "k": 14,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL",
+          "RRLLLLLLL",
+          "RRRLLLLL",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 41,
+        "residuals": 17,
+        "k": 15,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL",
+          "RRLLLLLLL",
+          "RRRLLLLL",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 48,
+        "residuals": 32,
+        "k": 16,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLLLLL$",
+          "RRLLLLLLL",
+          "RRRLLLLL",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 87,
+        "residuals": 48,
+        "k": 17,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RRLLLLLLL",
+          "RRRLLLLL",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 97,
+        "residuals": 42,
+        "k": 18,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RRLLLLLLL",
+          "RRRLLLLL",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 104,
+        "residuals": 40,
+        "k": 19,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "RL$",
+          "RLL$",
+          "RLLLL$",
+          "RLLLLLLLLLL$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLLL",
+          "RRRRLLLL",
+          "RRRRRLLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 152,
+        "residuals": 40,
+        "k": 20,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "RL$",
+          "RLL$",
+          "RLLLL$",
+          "RLLLLLLLLLL$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLLL",
+          "RRRRLLLL",
+          "RRRRRLLL",
+          "RRRRRRRLL$"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 167,
+        "residuals": 42,
+        "k": 21,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RRLL$",
+          "RRLLLLLLL",
+          "RRRL$",
+          "RRRLLLL$",
+          "RRRLLLLL",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 181,
+        "residuals": 43,
+        "k": 22,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RRLL$",
+          "RRLLLLLLL",
+          "RRRL$",
+          "RRRLLLL$",
+          "RRRLLLLL",
+          "RRRR$",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 262,
+        "residuals": 68,
+        "k": 23,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RRLL$",
+          "RRLLLLLLL",
+          "RRR$",
+          "RRRL$",
+          "RRRLLLL$",
+          "RRRLLLLL",
+          "RRRR$",
+          "RRRRL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 299,
+        "residuals": 80,
+        "k": 24,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RRLL$",
+          "RRLLLLLLL",
+          "RRR$",
+          "RRRL$",
+          "RRRLLLL$",
+          "RRRLLLLL",
+          "RRRR$",
+          "RRRRL",
+          "RRRRRRRLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 306,
+        "residuals": 55,
+        "k": 25,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RRLL$",
+          "RRLLLLLLL",
+          "RRR$",
+          "RRRL$",
+          "RRRLLLL$",
+          "RRRLLLLL",
+          "RRRR$",
+          "RRRRL",
+          "RRRRRRLLL",
+          "RRRRRRRLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 341,
+        "residuals": 61,
+        "k": 26,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RRLL$",
+          "RRLLLLLLL",
+          "RRR$",
+          "RRRL$",
+          "RRRLLLL$",
+          "RRRLLLLL",
+          "RRRR$",
+          "RRRRL",
+          "RRRRRRLLL",
+          "RRRRRRRLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 409,
+        "residuals": 82,
+        "k": 26,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RRLL$",
+          "RRLLLLLLL",
+          "RRR$",
+          "RRRL$",
+          "RRRLLLL$",
+          "RRRLLLLL",
+          "RRRR$",
+          "RRRRL",
+          "RRRRRRLLL",
+          "RRRRRRRLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 430,
+        "residuals": 84,
+        "k": 26,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RRLL$",
+          "RRLLLLLLL",
+          "RRR$",
+          "RRRL$",
+          "RRRLLLL$",
+          "RRRLLLLL",
+          "RRRR$",
+          "RRRRL",
+          "RRRRRRLLL",
+          "RRRRRRRLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 437,
+        "residuals": 93,
+        "k": 26,
+        "word": 47,
+        "maximal_paths": [
+          "$",
+          "L$",
+          "LL$",
+          "LLL$",
+          "LLLL$",
+          "LLLLL$",
+          "LLLLLL$",
+          "LLLLLLL$",
+          "LLLLLLLL$",
+          "LLLLLLLLLL$",
+          "LLLLLLLLLLL$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RRLL$",
+          "RRLLLLLLL",
+          "RRR$",
+          "RRRL$",
+          "RRRLLLL$",
+          "RRRLLLLL",
+          "RRRR$",
+          "RRRRL",
+          "RRRRRRLLL",
+          "RRRRRRRLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 462,
+        "residuals": 108,
+        "k": 27,
+        "word": 249,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "RL$",
+          "RLL$",
+          "RLLLL$",
+          "RLLLLLLL$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL",
+          "RRR$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLL$",
+          "RRRLLLL$",
+          "RRRLLLLL$",
+          "RRRLLLLLL$",
+          "RRRLLLLLLL$",
+          "RRRRLLLL$",
+          "RRRRR$",
+          "RRRRRLLLL$",
+          "RRRRRRRL",
+          "RRRRRRRRRLL$"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 463,
+        "residuals": 87,
+        "k": 28,
+        "word": 249,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "RL$",
+          "RLL$",
+          "RLLLL$",
+          "RLLLLLLL$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL",
+          "RRR$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLL$",
+          "RRRLLLL$",
+          "RRRLLLLL$",
+          "RRRLLLLLL$",
+          "RRRLLLLLLL$",
+          "RRRRLLLL$",
+          "RRRRR$",
+          "RRRRRLLL$",
+          "RRRRRLLLL$",
+          "RRRRRRRL",
+          "RRRRRRRRRLL$"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 783,
+        "residuals": 87,
+        "k": 28,
+        "word": 249,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "RL$",
+          "RLL$",
+          "RLLLL$",
+          "RLLLLLLL$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL",
+          "RRR$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLL$",
+          "RRRLLLL$",
+          "RRRLLLLL$",
+          "RRRLLLLLL$",
+          "RRRLLLLLLL$",
+          "RRRRLLLL$",
+          "RRRRR$",
+          "RRRRRLLL$",
+          "RRRRRLLLL$",
+          "RRRRRRRL",
+          "RRRRRRRRRLL$"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 793,
+        "residuals": 84,
+        "k": 28,
+        "word": 249,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "RL$",
+          "RLL$",
+          "RLLLL$",
+          "RLLLLLLL$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL",
+          "RRR$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLL$",
+          "RRRLLLL$",
+          "RRRLLLLL$",
+          "RRRLLLLLL$",
+          "RRRLLLLLLL$",
+          "RRRRLLLL$",
+          "RRRRR$",
+          "RRRRRLLL$",
+          "RRRRRLLLL$",
+          "RRRRRRRL",
+          "RRRRRRRRRLL$"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 812,
+        "residuals": 216,
+        "k": 28,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "R$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RLLLLLLLLLL$",
+          "RR$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL$",
+          "RRLLLLLLLL$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLLL$",
+          "RRRRLLL$",
+          "RRRRLLLL",
+          "RRRRRLL$",
+          "RRRRRLLL",
+          "RRRRRRRLL$",
+          "RRRRRRRLLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 815,
+        "residuals": 218,
+        "k": 28,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "R$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RLLLLLLLLLL$",
+          "RR$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL$",
+          "RRLLLLLLLL$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLLL$",
+          "RRRRLLL$",
+          "RRRRLLLL",
+          "RRRRRLL$",
+          "RRRRRLLL",
+          "RRRRRRRLL$",
+          "RRRRRRRLLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 836,
+        "residuals": 220,
+        "k": 29,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "R$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RLLLLLLLLLL$",
+          "RR$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL$",
+          "RRLLLLLLLL$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLLL$",
+          "RRRRL$",
+          "RRRRLLL$",
+          "RRRRLLLL",
+          "RRRRRLL$",
+          "RRRRRLLL",
+          "RRRRRRRLL$",
+          "RRRRRRRLLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 838,
+        "residuals": 161,
+        "k": 30,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "R$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RLLLLLLLLLL$",
+          "RR$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL$",
+          "RRLLLLLLLL$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLL$",
+          "RRRLLLL$",
+          "RRRRL$",
+          "RRRRLLL$",
+          "RRRRLLLL",
+          "RRRRRLL$",
+          "RRRRRLLL",
+          "RRRRRRRLL$",
+          "RRRRRRRLLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 843,
+        "residuals": 115,
+        "k": 31,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "R$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RLLLLLLLLLL$",
+          "RR$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL$",
+          "RRLLLLLLLL$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLL$",
+          "RRRLLLL$",
+          "RRRRL$",
+          "RRRRLLL$",
+          "RRRRLLLL",
+          "RRRRRLL$",
+          "RRRRRLLL",
+          "RRRRRRLLL",
+          "RRRRRRRLL$",
+          "RRRRRRRLLL"
+        ],
+        "cycle": null
+      },
+      {
+        "through": 865,
+        "residuals": 110,
+        "k": 31,
+        "word": 206,
+        "maximal_paths": [
+          "L$",
+          "LL$",
+          "LLL$",
+          "R$",
+          "RL$",
+          "RLL$",
+          "RLLL$",
+          "RLLLL$",
+          "RLLLLLL$",
+          "RLLLLLLLLLL$",
+          "RR$",
+          "RRL$",
+          "RRLL$",
+          "RRLLL$",
+          "RRLLLL$",
+          "RRLLLLL$",
+          "RRLLLLLL$",
+          "RRLLLLLLL$",
+          "RRLLLLLLLL$",
+          "RRRL$",
+          "RRRLL$",
+          "RRRLLL$",
+          "RRRLLLL$",
+          "RRRRL$",
+          "RRRRLLL$",
+          "RRRRLLLL",
+          "RRRRRLL$",
+          "RRRRRLLL",
+          "RRRRRRLLL",
+          "RRRRRRRLL$",
+          "RRRRRRRLLL"
+        ],
+        "cycle": null
+      }
+    ]
+  },
+  "deletions": {
+    "LR": {
+      "single": {
+        "base": {
+          "k": 27,
+          "forms": [
+            15,
+            249
+          ],
+          "tokens": 130200
+        },
+        "210": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "211": {
+          "k": 27,
+          "forms": [
+            206,
+            15
+          ],
+          "tokens": 129867
+        },
+        "212": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "160": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 129284
+        },
+        "214": {
+          "k": 27,
+          "forms": [
+            206,
+            15,
+            249
+          ],
+          "tokens": 132127
+        },
+        "162": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "163": {
+          "k": 27,
+          "forms": [
+            206,
+            15,
+            249
+          ],
+          "tokens": 132292
+        },
+        "215": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "216": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "164": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "165": {
+          "k": 27,
+          "forms": [
+            206,
+            15,
+            249
+          ],
+          "tokens": 132306
+        },
+        "166": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "217": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "167": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "168": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "173": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "225": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "220": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "221": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "222": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "223": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "224": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "226": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "228": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "227": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "175": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "170": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "230": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "49": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "47": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "52": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "229": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "231": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "232": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "44": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "thoughts": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "students": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog01": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog02": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog03": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog04": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog05": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog06": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog07": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog08": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog09": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog10": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog11": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog12": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog13": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog14": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog15": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog16": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog17": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog18": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog19": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog20": {
+          "k": 27,
+          "forms": [
+            206,
+            249
+          ],
+          "tokens": 127808
+        },
+        "blog21": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog22": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog23": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog24": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog25": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog26": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog27": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog28": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog29": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog30": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog31": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog32": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        },
+        "blog33": {
+          "k": 28,
+          "forms": [
+            206
+          ]
+        }
+      },
+      "controls": {
+        "no_family": {
+          "k": 27,
+          "forms": [
+            15
+          ],
+          "tokens": 118670
+        },
+        "no_editions": {
+          "k": 27,
+          "forms": [
+            206,
+            15
+          ],
+          "tokens": 122176
+        },
+        "only_blog": {
+          "k": 17,
+          "forms": [
+            15,
+            351
+          ],
+          "tokens": 50160
+        },
+        "only_papers": {
+          "k": 26,
+          "forms": [
+            47
+          ],
+          "tokens": 64971
+        },
+        "journals": {
+          "k": 15,
+          "forms": [
+            206,
+            47,
+            71
+          ],
+          "tokens": 15414
+        }
+      },
+      "histogram": {
+        "27": 7,
+        "28": 64
+      }
+    },
+    "RL": {
+      "single": {
+        "base": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "210": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "211": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 129867
+        },
+        "212": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "160": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 129284
+        },
+        "214": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "162": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "163": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "215": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "216": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "164": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 126127
+        },
+        "165": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 132306
+        },
+        "166": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "217": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "167": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "168": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "173": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "225": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "220": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "221": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "222": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 132845
+        },
+        "223": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "224": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "226": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "228": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "227": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 131967
+        },
+        "175": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "170": {
+          "k": 26,
+          "forms": [
+            249,
+            206
+          ],
+          "tokens": 125939
+        },
+        "230": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "49": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 131633
+        },
+        "47": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "52": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "229": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "231": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "232": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "44": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "thoughts": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "students": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog01": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog02": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog03": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 132997
+        },
+        "blog04": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog05": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog06": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog07": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog08": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 131181
+        },
+        "blog09": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog10": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog11": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog12": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog13": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog14": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog15": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog16": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog17": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog18": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog19": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog20": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog21": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog22": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog23": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog24": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog25": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog26": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog27": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog28": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog29": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog30": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog31": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog32": {
+          "k": 28,
+          "forms": [
+            249
+          ]
+        },
+        "blog33": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 128392
+        }
+      },
+      "controls": {
+        "no_family": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 118670
+        },
+        "no_editions": {
+          "k": 27,
+          "forms": [
+            249
+          ],
+          "tokens": 122176
+        },
+        "only_blog": {
+          "k": 16,
+          "forms": [
+            15
+          ],
+          "tokens": 50160
+        },
+        "only_papers": {
+          "k": 26,
+          "forms": [
+            47
+          ],
+          "tokens": 64971
+        },
+        "journals": {
+          "k": 14,
+          "forms": [
+            47,
+            71
+          ],
+          "tokens": 15414
+        }
+      },
+      "histogram": {
+        "26": 1,
+        "27": 10,
+        "28": 60
+      }
+    }
+  }
+}
