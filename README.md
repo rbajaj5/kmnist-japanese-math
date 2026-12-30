@@ -4,6 +4,17 @@ A leave-one-page-out experiment on 18 pages of Japanese mathematical prose. Can 
 
 Keeping **two nearby kanji per side** alongside kana raised whole-run top-1 retrieval from **88 to 143 of 641** eligible masks (13.7% to 22.3%). The ten hiragana from the KMNIST class map alone gave **11 of 641** (1.7%). The experiment uses those ten labels as a text filter. It assumes perfect character recognition and uses no images, OCR or neural model.
 
+## Do Sanskrit context labels reduce the maximum?
+
+Renaming 定義, 距離 and 対応 as *lakṣaṇa*, *viprakarṣa* and *ānurūpya* leaves **28/28** unchanged on the 71-source corpus. Tagging words by which cue families occur within eight tokens gives **25/26**. A single flag for any nearby cue matches that result with 778 fewer forms. The reduction depends on splitting the vocabulary by context. The three separate labels add no further reduction in this comparison.
+
+[Results and proof](TRIAD.md) · [All 214 cases](triad.csv) · [Grok audit instructions](GROK_TRIAD.md)
+
+~~~sh
+python3 -B check_triad.py --quick
+python3 -B check_triad.py --verify
+~~~
+
 ## How fast can a damaged Japanese arithmetic diagram be recovered?
 
 In [Murai’s eight-row triangle](MURAI.md), exactly **one of 293,930** ways to hide twelve interior entries permits recovery in one parallel round. Others require six. We checked all 2,097,152 masks, solved an alternating erasure game and measured lexical valency on local sums separately from the prose corpus.
